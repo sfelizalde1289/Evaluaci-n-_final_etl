@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": { "column": "amount", "min_value": 0.01, "max_value": 100000, "mostly": 0.99 },
+      "meta": { "description": "Montos razonables", "severity": "WARNING" }
+    },
+    {
+      "expectation_type": "expect_column_values_to_match_regex",
+      "kwargs": { "column": "transaction_id", "regex": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+      "meta": { "description": "Formato UUID", "severity": "WARNING" }
+    }
+  ]
+}

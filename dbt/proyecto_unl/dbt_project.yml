@@ -1,0 +1,13 @@
+﻿name: 'proyecto_unl'
+version: '1.0.0'
+profile: 'proyecto_unl'
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+models:
+  proyecto_unl:
+    +materialized: view
+    staging:
+      +schema: staging
+    marts:
+      +schema: analytics

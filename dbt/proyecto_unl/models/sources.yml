@@ -1,0 +1,7 @@
+version: 1
+sources:
+  - name: prod_source
+    schema: prod
+    tables:
+      - name: raw_transactions
+    

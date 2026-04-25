@@ -1,0 +1,34 @@
+{
+  "expectations": [
+    {
+      "expectation_type": "expect_table_row_count_to_be_between",
+      "kwargs": { "min_value": 1, "max_value": 100000 },
+      "meta": { "description": "Hay al menos 1 registro", "severity": "CRITICAL" }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": { "column": "user_id" },
+      "meta": { "description": "user_id obligatorio", "severity": "CRITICAL" }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": { "column": "transaction_id" },
+      "meta": { "description": "PK obligatoria", "severity": "CRITICAL" }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_unique",
+      "kwargs": { "column": "transaction_id" },
+      "meta": { "description": "PK única", "severity": "CRITICAL" }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": { "column": "currency", "value_set": ["USD", "EUR", "GBP"] },
+      "meta": { "description": "Monedas válidas", "severity": "CRITICAL" }
+    },
+    {
+      "expectation_type": "expect_column_values_to_be_in_set",
+      "kwargs": { "column": "status", "value_set": ["COMPLETED", "PENDING", "FAILED"] },
+      "meta": { "description": "Estados válidos", "severity": "CRITICAL" }
+    }
+  ]
+}
